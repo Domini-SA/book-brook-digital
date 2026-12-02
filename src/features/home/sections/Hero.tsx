@@ -1,6 +1,7 @@
 import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react';
 import { useEffect, useId, useRef, useState } from 'react';
 
+import heroImg from '@/assets/photos/hero-writing-notebook.jpg';
 import { buy, GAP_MAX, hero } from '@/shared/content';
 import { ButtonLink, cn, container, GapBlank, PenArrow, PenNote } from '@/shared/design-system';
 import { duration } from '@/shared/motion/tokens';
@@ -152,6 +153,16 @@ export function Hero() {
             <PenArrow className="mt-1 ml-[-3.5rem] h-[11rem] w-[8rem] text-ink" />
           </div>
           <PenNote className="-mt-2 lg:hidden">{hero.note}</PenNote>
+          <img
+            src={heroImg}
+            alt={hero.photoAlt}
+            width={1800}
+            height={1200}
+            loading="eager"
+            decoding="async"
+            fetchPriority="high"
+            className="aspect-[4/3] w-full max-w-[28rem] object-cover object-[45%_40%] shadow-page lg:max-w-none"
+          />
           <div className="lg:pb-4">
             <p className="max-w-[20rem] text-body font-semibold">{hero.product}</p>
             <ButtonLink id="hero-buy" href="/checkout" className="mt-5">

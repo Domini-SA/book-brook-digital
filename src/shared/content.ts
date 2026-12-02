@@ -48,6 +48,7 @@ export const hero = {
   a11y: (word: string) => `I'm done apologizing for ${word || '…'}.`,
   limit: `${GAP_MAX} characters is the limit. It stays in your browser.`,
   note: 'go on. only your browser sees this.',
+  photoAlt: 'A woman writing with a pen in an open notebook on her lap.',
   product: `${PRODUCT}: an ebook and a 12-week workbook you write in.`,
   ribbons: [
     'I keep saying yes to',
@@ -66,6 +67,7 @@ export const workbook = {
   title: 'A book you finish in your own words.',
   body: 'Each chapter of the ebook opens with an unfinished sentence. The workbook gives you the pages to finish it, one week at a time, with a pen and no one watching.',
   a11y: 'An open workbook: week 1 on the left, the sentence finished in pen on the right.',
+  photoAlt: 'Close-up of a hand writing in a lined notebook resting on a knee.',
 };
 
 /** FICTÍCIO: as 12 frases e o nome curto de cada capítulo (09: lista final em aberto). */
@@ -97,6 +99,7 @@ export const sample = {
   word: 'decide.',
   body: 'The free sample is the introduction and the opening of chapter one, as a 6-page PDF. No email needed.',
   cta: 'Download the free sample (PDF)',
+  photoAlt: 'A hand holding a pen over a page of handwritten notes, in low light.',
   downloading: 'Downloading…',
   failed: 'The download did not start. Check your connection and try again.',
   page: {
@@ -108,6 +111,7 @@ export const sample = {
 };
 
 export const forYou = {
+  photoAlt: 'Seen over her shoulder, a woman fills the pages of an open journal with a pen.',
   text: 'For you if you say sorry before you ask, if your list has everyone on it but you, and if you think better with a pen in your hand.',
   note: "it's a book, not therapy. if you need support right now, please talk to someone you trust or a professional.",
 };
@@ -133,6 +137,7 @@ export const refund = {
 
 export const faq = {
   title: 'Questions, answered.',
+  photoAlt: 'A small notebook and a pen on a wooden table outdoors, next to a cup.',
   body: ['Something else? Write to ', CONTACT, '. We answer within 2 business days.'] as const,
   items: [
     {

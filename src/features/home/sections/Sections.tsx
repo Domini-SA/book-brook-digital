@@ -1,5 +1,9 @@
 import { useState } from 'react';
 
+import faqImg from '@/assets/photos/notebook-pen-table.jpg';
+import forYouImg from '@/assets/photos/journal-over-shoulder.jpg';
+import lapImg from '@/assets/photos/notebook-on-lap.jpg';
+import sampleImg from '@/assets/photos/hand-pen-grid-notebook.jpg';
 import {
   buy,
   CONTACT,
@@ -77,6 +81,15 @@ export function Workbook() {
               {workbook.title}
             </h2>
             <p className="mt-6 max-w-[28rem] text-body-l">{workbook.body}</p>
+            <img
+              src={lapImg}
+              alt={workbook.photoAlt}
+              width={1024}
+              height={683}
+              loading="lazy"
+              decoding="async"
+              className="mt-10 aspect-[3/2] w-full max-w-[28rem] object-cover shadow-page"
+            />
           </div>
         </Reveal>
       </div>
@@ -153,6 +166,15 @@ export function Sample() {
           <ButtonLink href={SAMPLE_PDF} variant="paper" download className="mt-8">
             {sample.cta}
           </ButtonLink>
+          <img
+            src={sampleImg}
+            alt={sample.photoAlt}
+            width={1400}
+            height={933}
+            loading="lazy"
+            decoding="async"
+            className="mt-12 aspect-[16/9] w-full max-w-[34rem] object-cover object-[60%_50%]"
+          />
         </Reveal>
         <Reveal i={1}>
           <article className="bg-surface p-8 text-ink shadow-page md:p-12">
@@ -177,6 +199,17 @@ export function ForYou() {
         </Reveal>
         <Reveal i={1}>
           <PenNote className="mx-auto mt-10 max-w-[48rem] text-pen">{forYou.note}</PenNote>
+        </Reveal>
+        <Reveal i={2}>
+          <img
+            src={forYouImg}
+            alt={forYou.photoAlt}
+            width={1024}
+            height={683}
+            loading="lazy"
+            decoding="async"
+            className="mx-auto mt-12 aspect-[4/3] w-full max-w-[56rem] object-cover object-[50%_55%] shadow-page sm:aspect-[2/1] md:mt-16"
+          />
         </Reveal>
       </div>
     </section>
@@ -271,6 +304,15 @@ export function Faq() {
             </a>
             {c}
           </p>
+          <img
+            src={faqImg}
+            alt={faq.photoAlt}
+            width={683}
+            height={1024}
+            loading="lazy"
+            decoding="async"
+            className="mt-10 hidden aspect-[4/5] w-full max-w-[22rem] object-cover object-[50%_60%] shadow-page lg:block"
+          />
         </Reveal>
         <Reveal i={1}>
           <FaqList items={faq.items} className="border-t-2 border-border lg:border-t-0" />
